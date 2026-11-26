@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Organização de pedidos e extratos para small business | DF</title>
+  <meta name="description" content="Transforme extratos e pedidos em planilhas prontas para importar. Atendimento humano e prático para negócios de Brasília.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topo">
+    <div class="wrap">
+      <a class="marca" href="/">Organiza Fácil <span>DF</span></a>
+      <nav>
+        <a href="#como-funciona">Como funciona</a>
+        <a href="#contato">Contato</a>
+        <a href="/parceiros/">Parceiros</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero wrap">
+      <div>
+        <p class="selo">Feito para negócios de Brasília</p>
+        <h1>Menos tempo ajustando planilha. Mais tempo vendendo.</h1>
+        <p class="lead">Você envia o extrato ou a lista de pedidos pelo WhatsApp. A gente organiza e devolve arquivos prontos para você importar no seu sistema — sem digitar tudo de novo.</p>
+        <div class="acoes">
+          <a class="botao" href="#contato">Quero organizar meus pedidos</a>
+          <a class="botao botao-claro" href="https://wa.me/556194476547?text=Ol%C3%A1%2C%20vim%20pela%20p%C3%A1gina%20e%20quero%20saber%20como%20organizar%20meus%20pedidos" target="_blank" rel="noopener">Falar no WhatsApp</a>
+        </div>
+        <p class="aviso">Atendimento humano. Sem automação de voz e sem promessa de resposta imediata.</p>
+      </div>
+      <aside class="cartao" aria-label="Exemplo de resultado">
+        <p class="cartao-titulo">O que você recebe</p>
+        <ul>
+          <li><strong>TSV</strong> para importar no Makro</li>
+          <li><strong>TXT</strong> com os lançamentos organizados</li>
+          <li>Conferência das entradas e saídas</li>
+        </ul>
+        <p class="cartao-pe">Você revisa antes de importar. Nada é lançado direto no seu sistema.</p>
+      </aside>
+    </section>
+
+    <section id="como-funciona" class="wrap secao">
+      <h2>Como funciona</h2>
+      <ol class="passos">
+        <li><span>1</span><div><strong>Você envia</strong><p>Uma foto ou PDF do extrato, ou a lista de pedidos que já tem.</p></div></li>
+        <li><span>2</span><div><strong>A gente organiza</strong><p>Conferimos os dados e separamos o que precisa de ajuste.</p></div></li>
+        <li><span>3</span><div><strong>Você importa</strong><p>Recebe os arquivos e importa no seu ritmo, com tudo revisado.</p></div></li>
+      </ol>
+    </section>
+
+    <section id="contato" class="wrap secao">
+      <h2>Quer uma mão com a organização?</h2>
+      <p>Preencha seus dados. Nossa equipe responde pelo WhatsApp para entender o seu caso. Sem compromisso.</p>
+      <form id="form-lead" class="formulario" novalidate>
+        <label for="nome">Nome *</label>
+        <input id="nome" name="nome" type="text" autocomplete="name" required maxlength="120" placeholder="Seu nome">
+
+        <label for="telefone">WhatsApp com DDD *</label>
+        <input id="telefone" name="telefone" type="tel" autocomplete="tel" required inputmode="numeric" placeholder="(61) 99999-9999">
+
+        <label for="empresa">Nome do negócio</label>
+        <input id="empresa" name="empresa" type="text" autocomplete="organization" maxlength="120" placeholder="Ex.: Doce Sabor">
+
+        <label for="como">Como podemos ajudar?</label>
+        <textarea id="como" name="descricao" rows="3" maxlength="500" placeholder="Ex.: tenho extrato e pedidos para organizar"></textarea>
+
+        <label for="encontrou">Como nos encontrou?</label>
+        <select id="encontrou" name="como_encontrou">
+          <option value="">Selecione</option>
+          <option>Google</option>
+          <option>Instagram</option>
+          <option>WhatsApp</option>
+          <option>Indicação</option>
+          <option>Parceiro</option>
+          <option>Outro</option>
+        </select>
+
+        <label class="check">
+          <input type="checkbox" id="lgpd" required>
+          <span>Concordo que meus dados sejam usados apenas para este contato, conforme a <a href="/privacidade.html">Política de Privacidade</a>.</span>
+        </label>
+
+        <input type="hidden" name="origem" value="landing">
+        <input type="hidden" name="utm_source" id="utm_source">
+        <input type="hidden" name="utm_medium" id="utm_medium">
+        <input type="hidden" name="utm_campaign" id="utm_campaign">
+
+        <button type="submit">Enviar</button>
+        <p id="feedback" class="feedback" role="status" aria-live="polite"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="rodape">
+    <div class="wrap">
+      <p>Organiza Fácil DF — atendimento em Brasília e região.</p>
+      <p><a href="/privacidade.html">Privacidade</a> · <a href="/parceiros/">Seja parceiro</a></p>
+    </div>
+  </footer>
+  <script src="form.js"></script>
+</body>
+</html>

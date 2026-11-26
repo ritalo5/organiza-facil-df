@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Seja parceiro | Organiza Fácil DF</title>
+  <meta name="description" content="Parcerias com contadores, agências e profissionais que atendem pequenos negócios em Brasília.">
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+  <header class="topo">
+    <div class="wrap">
+      <a class="marca" href="/">Organiza Fácil <span>DF</span></a>
+      <nav>
+        <a href="/#como-funciona">Como funciona</a>
+        <a href="/#contato">Contato</a>
+        <a href="/parceiros/">Parceiros</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap secao">
+    <p class="selo">Parcerias em Brasília</p>
+    <h1>Indique e ganhe comissão por cada cliente atendido</h1>
+    <p class="lead">Se você atende pequenos negócios — contador, agência de marketing, designer ou consultor — pode indicar a Organiza Fácil DF. Cada indicação que fecha vira comissão para você.</p>
+
+    <div class="cartao">
+      <h2>Como funciona para o parceiro</h2>
+      <ul>
+        <li>Você informa o contato do cliente (com autorização dele).</li>
+        <li>Nós fazemos o primeiro atendimento e o acompanhamento.</li>
+        <li>Se o cliente contratar, você recebe comissão por indicação.</li>
+        <li>Os valores e a forma de pagamento são acordados antes de qualquerEnvio.</li>
+      </ul>
+      <p class="cartao-pe">Sem promessa de resultado e sem cobrança para o parceiro. A comissão depende de fechamento efetivo.</p>
+    </div>
+
+    <h2>Quero ser parceiro</h2>
+    <p>Preencha seus dados para receber os detalhes da parceria.</p>
+    <form id="form-lead" class="formulario" novalidate>
+      <label for="nome">Nome *</label>
+      <input id="nome" name="nome" type="text" autocomplete="name" required maxlength="120">
+
+      <label for="telefone">WhatsApp com DDD *</label>
+      <input id="telefone" name="telefone" type="tel" autocomplete="tel" required inputmode="numeric">
+
+      <label for="empresa">Escritório / empresa</label>
+      <input id="empresa" name="empresa" type="text" autocomplete="organization" maxlength="120">
+
+      <label for="descricao">O que você faz e como atende seus clientes?</label>
+      <textarea id="descricao" name="descricao" rows="3" maxlength="500"></textarea>
+
+      <label class="check">
+        <input type="checkbox" id="lgpd" required>
+        <span>Concordo que meus dados sejam usados apenas para este contato, conforme a <a href="/privacidade.html">Política de Privacidade</a>.</span>
+      </label>
+
+      <input type="hidden" name="origem" value="parceiro">
+      <input type="hidden" name="parceiro" id="parceiro-codigo" value="">
+      <input type="hidden" name="utm_source" id="utm_source">
+      <input type="hidden" name="utm_medium" id="utm_medium">
+      <input type="hidden" name="utm_campaign" id="utm_campaign">
+
+      <button type="submit">Quero receber os detalhes</button>
+      <p id="feedback" class="feedback" role="status" aria-live="polite"></p>
+    </form>
+  </main>
+
+  <footer class="rodape">
+    <div class="wrap">
+      <p>Organiza Fácil DF — atendimento em Brasília e região.</p>
+      <p><a href="/privacidade.html">Privacidade</a> · <a href="/">Início</a></p>
+    </div>
+  </footer>
+  <script src="../form.js"></script>
+</body>
+</html>

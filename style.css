@@ -1,0 +1,61 @@
+:root {
+  --verde: #0f6b4f;
+  --verde-escuro: #0a4d39;
+  --creme: #f7f4ed;
+  --tinta: #20322c;
+  --borda: #d9e4dd;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font: 16px/1.55 system-ui, -apple-system, "Segoe UI", sans-serif;
+  color: var(--tinta);
+  background: var(--creme);
+}
+.wrap { width: min(100% - 2.5rem, 980px); margin-inline: auto; }
+.topo { background: #fff; border-bottom: 1px solid var(--borda); }
+.topo .wrap { display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding: 1rem 0; flex-wrap: wrap; }
+.marca { font-weight: 800; font-size: 1.15rem; color: var(--verde-escuro); text-decoration: none; }
+.marca span { color: #d98b2b; }
+.topo nav { display: flex; gap: 1.1rem; flex-wrap: wrap; }
+.topo nav a { color: var(--tinta); text-decoration: none; font-size: .93rem; }
+.topo nav a:hover { color: var(--verde); text-decoration: underline; }
+.hero { display: grid; grid-template-columns: 1.3fr .9fr; gap: 2.5rem; align-items: center; padding: 4rem 0 3rem; }
+.selo { display: inline-block; background: #e3f0e9; color: var(--verde-escuro); padding: .3rem .7rem; border-radius: 999px; font-size: .8rem; font-weight: 700; }
+h1 { font-size: clamp(2rem, 5vw, 3rem); line-height: 1.1; margin: 1rem 0; color: var(--verde-escuro); }
+h2 { color: var(--verde-escuro); font-size: 1.6rem; }
+.lead { font-size: 1.1rem; max-width: 60ch; }
+.acoes { display: flex; gap: .8rem; flex-wrap: wrap; margin: 1.8rem 0 .8rem; }
+.botao { display: inline-block; background: var(--verde); color: #fff; padding: .85rem 1.2rem; border-radius: 8px; text-decoration: none; font-weight: 700; }
+.botao:hover { background: var(--verde-escuro); }
+.botao-claro { background: #fff; color: var(--verde-escuro); border: 1px solid var(--borda); }
+.aviso { font-size: .85rem; color: #64766f; }
+.cartao { background: #fff; border: 1px solid var(--borda); border-radius: 14px; padding: 1.6rem; box-shadow: 0 8px 30px rgba(15,107,79,.07); }
+.cartao-titulo { font-weight: 700; margin-top: 0; color: var(--verde-escuro); }
+.cartao ul { padding-left: 1.2rem; }
+.cartao li { margin: .5rem 0; }
+.cartao-pe { font-size: .85rem; color: #64766f; margin-bottom: 0; }
+.secao { padding: 2.5rem 0; }
+.passos { list-style: none; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 1rem; }
+.passos li { display: flex; gap: 1rem; background: #fff; border: 1px solid var(--borda); padding: 1.2rem; border-radius: 12px; }
+.passos span { background: var(--verde); color: #fff; width: 2rem; height: 2rem; border-radius: 50%; display: grid; place-items: center; font-weight: 700; flex: none; }
+.passos p { margin: .3rem 0 0; color: #4c5f58; }
+.formulario { display: grid; gap: .6rem; max-width: 560px; background: #fff; padding: 1.6rem; border: 1px solid var(--borda); border-radius: 14px; }
+.formulario label { font-weight: 600; font-size: .9rem; }
+.formulario input[type=text], .formulario input[type=tel], .formulario textarea, .formulario select {
+  width: 100%; padding: .75rem; border: 1px solid #bfcfc7; border-radius: 8px; font: inherit; background: #fff;
+}
+.formulario input:focus, .formulario textarea:focus, .formulario select:focus { outline: 2px solid #9ecdb8; border-color: var(--verde); }
+.check { display: flex; gap: .6rem; align-items: flex-start; font-weight: 400 !important; font-size: .85rem !important; }
+.check input { margin-top: .25rem; }
+.check a { color: var(--verde); }
+.formulario button { background: var(--verde); color: #fff; border: 0; border-radius: 8px; padding: .85rem 1.2rem; font: inherit; font-weight: 700; cursor: pointer; }
+.formulario button:hover { background: var(--verde-escuro); }
+.formulario button:disabled { opacity: .6; cursor: wait; }
+.feedback { font-size: .9rem; margin: 0; min-height: 1.4em; }
+.rodape { border-top: 1px solid var(--borda); background: #fff; padding: 1.5rem 0; font-size: .9rem; color: #4c5f58; }
+.rodape .wrap { display: flex; justify-content: space-between; gap: 1rem; flex-wrap: wrap; }
+.rodape a { color: var(--verde); }
+@media (max-width: 760px) {
+  .hero { grid-template-columns: 1fr; padding-top: 2.5rem; }
+}
