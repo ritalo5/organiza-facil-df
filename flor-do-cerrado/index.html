@@ -1,0 +1,178 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Flor do Cerrado — Catálogo digital (demonstração)</title>
+  <meta name="description" content="Exemplo de catálogo digital para artesanato do Cerrado, em Brasília. Peça seu orçamento pelo WhatsApp.">
+  <style>
+    :root {
+      --verde: #2f6b4f;
+      --verde-escuro: #1d4635;
+      --terroso: #a4612b;
+      --creme: #fbf7ef;
+      --tinta: #23332d;
+      --borda: #e2dccd;
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; font: 16px/1.6 system-ui, -apple-system, "Segoe UI", sans-serif; color: var(--tinta); background: var(--creme); }
+    .wrap { width: min(100% - 2.5rem, 1040px); margin-inline: auto; }
+    a { color: var(--verde); }
+    .topo { background: #fff; border-bottom: 1px solid var(--borda); }
+    .topo .wrap { display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding: 1rem 0; flex-wrap: wrap; }
+    .marca { font-weight: 800; font-size: 1.1rem; color: var(--verde-escuro); text-decoration: none; }
+    .selo-demo { background: #f6e6d5; color: #8a4b1d; border: 1px solid #e5c7a7; border-radius: 999px; padding: .25rem .7rem; font-size: .76rem; font-weight: 800; letter-spacing: .04em; }
+    .topo nav { display: flex; gap: 1rem; flex-wrap: wrap; font-size: .92rem; }
+    .topo nav a { text-decoration: none; }
+    .topo nav a:hover { text-decoration: underline; }
+    .hero { display: grid; grid-template-columns: 1.15fr .85fr; gap: 2.5rem; align-items: center; padding: 3.5rem 0 2.5rem; }
+    .etiqueta { color: var(--terroso); font-weight: 800; font-size: .8rem; letter-spacing: .08em; text-transform: uppercase; }
+    h1 { font-size: clamp(2rem, 5vw, 2.9rem); line-height: 1.12; margin: .6rem 0 1rem; color: var(--verde-escuro); }
+    h2 { color: var(--verde-escuro); font-size: 1.55rem; margin-top: 0; }
+    .lead { font-size: 1.08rem; max-width: 58ch; }
+    .acoes { display: flex; gap: .8rem; flex-wrap: wrap; margin: 1.6rem 0 .7rem; }
+    .botao { display: inline-block; background: var(--verde); color: #fff; padding: .85rem 1.2rem; border-radius: 8px; text-decoration: none; font-weight: 700; }
+    .botao:hover { background: var(--verde-escuro); }
+    .botao-claro { background: #fff; color: var(--verde-escuro); border: 1px solid var(--borda); }
+    .aviso { font-size: .85rem; color: #68776f; }
+    .foto-principal { width: 100%; border-radius: 16px; border: 1px solid var(--borda); display: block; background: #fff; }
+    .legenda { font-size: .78rem; color: #68776f; margin-top: .5rem; }
+    .secao { padding: 2.6rem 0; border-top: 1px solid var(--borda); }
+    .history { display: grid; grid-template-columns: 280px 1fr; gap: 2rem; align-items: start; }
+    .history img { width: 100%; border-radius: 14px; border: 1px solid var(--borda); }
+    .history p { margin: .6rem 0; }
+    .selos { display: flex; gap: .5rem; flex-wrap: wrap; padding: 0; list-style: none; margin: 1rem 0 0; }
+    .selos li { background: #e9f2ec; color: var(--verde-escuro); border-radius: 999px; padding: .3rem .7rem; font-size: .82rem; font-weight: 600; }
+    .vitrine { margin-top: 1.5rem; }
+    .cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 1rem; }
+    .card { background: #fff; border: 1px solid var(--borda); border-radius: 14px; overflow: hidden; display: flex; flex-direction: column; }
+    .card .thumb { height: 130px; display: grid; place-items: center; font-size: 2.4rem; background: linear-gradient(135deg, #e8f0e9, #f4e7d5); }
+    .card img.thumb { width: 100%; height: 130px; object-fit: cover; }
+    .card .corpo { padding: 1rem 1.1rem 1.2rem; flex: 1; }
+    .card h3 { margin: 0 0 .35rem; color: var(--verde-escuro); font-size: 1.05rem; }
+    .card p { margin: 0; font-size: .92rem; color: #4c5f58; }
+    .card a { margin: 0 1.1rem 1.1rem; text-align: center; font-size: .9rem; }
+    .passos { list-style: none; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 1rem; margin: 1.4rem 0 0; }
+    .passos li { background: #fff; border: 1px solid var(--borda); border-radius: 12px; padding: 1.1rem; }
+    .passos span { display: grid; place-items: center; width: 2rem; height: 2rem; border-radius: 50%; background: var(--verde); color: #fff; font-weight: 800; }
+    .passos p { margin: .4rem 0 0; font-size: .9rem; color: #4c5f58; }
+    .chip { display: inline-block; background: #fff; border: 1px dashed var(--verde); color: var(--verde-escuro); border-radius: 8px; padding: .35rem .7rem; font-weight: 700; margin: .2rem; }
+    .rodape { border-top: 1px solid var(--borda); background: #fff; padding: 1.4rem 0; font-size: .88rem; color: #4c5f58; }
+    .rodape .wrap { display: flex; justify-content: space-between; gap: 1rem; flex-wrap: wrap; }
+    @media (max-width: 760px) {
+      .hero, .history { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+  <header class="topo">
+    <div class="wrap">
+      <a class="marca" href="../">Flor do Cerrado <span>· artesanato</span></a>
+      <nav>
+        <a href="#historia">História</a>
+        <a href="#colecao">Coleção</a>
+        <a href="#atendimento">Atendimento</a>
+        <span class="selo-demo">DEMONSTRAÇÃO</span>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero wrap">
+      <div>
+        <p class="etiqueta">Feito à mão em Brasília — DF</p>
+        <h1>Peças do Cerrado, com história e fibras naturais.</h1>
+        <p class="lead">Guirlandas, arranjos, acessórios e peças para noivas inspiradas na flora do Cerrado. Cada trabalho é feito sob encomenda pela mestra artesã Rozélia Mendes (Roze Mendes) e sua equipe.</p>
+        <div class="acoes">
+          <a class="botao" href="https://wa.me/556194476547?text=MENU" target="_blank" rel="noopener">Ver catálogo no WhatsApp</a>
+          <a class="botao botao-claro" href="#colecao">Ver a coleção aqui</a>
+        </div>
+        <p class="aviso">Ao abrir o WhatsApp, envie <strong>MENU</strong> para o bot de demonstração. Valores são feitos por orçamento.</p>
+      </div>
+      <div>
+        <img class="foto-principal" src="img/peca-premiada.jpg" alt="Peça artesanal Galinha folhas do cerrado, feita com palha da costa, fibra de bananeira e folhas do cerrado">
+        <p class="legenda">“Galinha folhas do cerrado” — 2º lugar Mestre Artesão no Prêmio Brasília de Artesanato 2023. Imagem: catálogo oficial do prêmio.</p>
+      </div>
+    </section>
+
+    <section id="historia" class="secao wrap">
+      <div class="history">
+        <div>
+          <img src="img/roze-atelie.png" alt="Artesã Roze Mendes em seu ateliê">
+          <p class="legenda">Roze Mendes. Foto: Ricardo Nogueira/Folhapress (imagem de divulgação).</p>
+        </div>
+        <div>
+          <h2>Nossa história</h2>
+          <p>A iniciativa começou em 2002 com trabalho comunitário e voluntário em Samambaia, no Distrito Federal, e se estruturou como grupo de produção voltado à decoração e aos acessórios de moda.</p>
+          <p>O trabalho usa folhas colhidas do Cerrado e a técnica de <strong>esqueletização</strong>, que retira a clorofila e deixa apenas o esqueleto da folha. Também entram fibras naturais como palha de milho, sisal, capim dourado, piaçaba e bananeira, além de crochê e bordado. Os tingimentos são naturais.</p>
+          <p>Ao longo de cerca de três décadas, a marca recebeu reconhecimento como o TOP 100 do Sebrae e o Prêmio Brasília de Artesanato, com participações em exposições e parcerias ligadas a UnB, Sesc SP e Riachuelo.</p>
+          <ul class="selos">
+            <li>TOP 100 Sebrae</li>
+            <li>Prêmio Brasília de Artesanato</li>
+            <li>Mestra artesã do DF</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="colecao" class="secao wrap vitrine">
+      <h2>O que você encontra</h2>
+      <p class="lead">Uma amostra do que pode ser encomendado. Para tamanhos, prazos e valores, fale com a atendente.</p>
+      <div class="cards">
+        <article class="card">
+          <div class="thumb" aria-hidden="true">🌿</div>
+          <div class="corpo">
+            <h3>Decoração</h3>
+            <p>Guirlandas, painéis, porta-guardanapos, sachês, ipês em crochê e arranjos com folhas esqueletizadas.</p>
+          </div>
+          <a class="botao" href="https://wa.me/556194476547?text=MENU" target="_blank" rel="noopener">Pedir orçamento</a>
+        </article>
+        <article class="card">
+          <div class="thumb" aria-hidden="true">📿</div>
+          <div class="corpo">
+            <h3>Acessórios</h3>
+            <p>Colares, chaveiros, brincos, broches e arranjos de cabelo feitos com fibras naturais.</p>
+          </div>
+          <a class="botao" href="https://wa.me/556194476547?text=MENU" target="_blank" rel="noopener">Pedir orçamento</a>
+        </article>
+        <article class="card">
+          <div class="thumb" aria-hidden="true">💐</div>
+          <div class="corpo">
+            <h3>Noivas</h3>
+            <p>Buquês e arranjos de cabelo com folhas do Cerrado, tingimento natural e acabamento sob encomenda.</p>
+          </div>
+          <a class="botao" href="https://wa.me/556194476547?text=MENU" target="_blank" rel="noopener">Pedir orçamento</a>
+        </article>
+        <article class="card">
+          <img class="thumb" src="img/artesanato-mestres.jpg" alt="Peças de artesanato apresentadas na Mostra de Mestres do Distrito Federal">
+          <div class="corpo">
+            <h3>Cursos e consultoria</h3>
+            <p>Esqueletização de folhas, fibras naturais, crochê e bordado. Foto: Cláudio Gerber/Setur.</p>
+          </div>
+          <a class="botao" href="https://wa.me/556194476547?text=MENU" target="_blank" rel="noopener">Saber mais</a>
+        </article>
+      </div>
+      <p class="legenda">Imagens acima são ilustrativas e usadas apenas nesta demonstração. Substituir por fotos autorizadas pela artesã antes de qualquer publicação comercial.</p>
+    </section>
+
+    <section id="atendimento" class="secao wrap">
+      <h2>Como funciona o atendimento</h2>
+      <p class="lead">O bot responde perguntas sobre o catálogo. O que ele não sabe, encaminha para a atendente humana.</p>
+      <ol class="passos">
+        <li><span>1</span><div><strong>Mande MENU</strong><p>Toque no botão do WhatsApp ou escreva MENU para começar.</p></div></li>
+        <li><span>2</span><div><strong>Escolha uma opção</strong><p>Digite de 1 a 7 para ver categorias, materiais ou montar um pedido.</p></div></li>
+        <li><span>3</span><div><strong>Fale com a atendente</strong><p>Digite 6 ou 7 para deixar seu pedido. A resposta é humana.</p></div></li>
+      </ol>
+      <p style="margin-top:1.2rem">Experimente: <span class="chip">MENU</span> <span class="chip">2</span> <span class="chip">7</span> <span class="chip">SAIR</span></p>
+      <p class="aviso">Página e respostas automáticas de demonstração. Sem preços tabelados, sem depoimentos e sem IA real anunciada.</p>
+    </section>
+  </main>
+
+  <footer class="rodape">
+    <div class="wrap">
+      <span>Flor do Cerrado — exemplo de catálogo digital · Brasília/DF</span>
+      <span><a href="../privacidade.html">Privacidade</a> · <a href="../">Voltar</a></span>
+    </div>
+  </footer>
+</body>
+</html>
