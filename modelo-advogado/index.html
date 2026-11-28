@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Silva Advocacia (exemplo) — Advogado em Brasília/DF | esboço</title>
+  <meta name="description" content="Esboço de site informativo de serviços jurídicos em Brasília/DF. Páginas por área de atuação e contato com o advogado.">
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body data-campanha="site">
+  <div class="rascunho">Rascunho comercial — áreas e dados de exemplo. Não publicar como está.</div>
+
+  <header class="topo">
+    <div class="wrap">
+      <a class="marca" href="./">Silva Advocacia (exemplo) <span>· esboço</span></a>
+      <nav>
+        <a href="#areas">Áreas de atuação</a>
+        <a href="#atendimento">Atendimento</a>
+        <a href="#contato">Contato</a>
+        <a href="./privacidade.html">Privacidade</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero wrap">
+      <div>
+        <p class="selo">Atendimento em Brasília/DF e região</p>
+        <h1>Informação clara sobre Divórcio e família, Inventário e Direito trabalhista</h1>
+        <p class="lead">Aqui você encontra uma página específica para cada área de atuação do escritório, com o tipo de demanda que tratamos e a forma de fazer o primeiro contato.</p>
+        <div class="acoes">
+          <a class="botao" href="https://wa.me/556194476547?text=Ol%C3%A1%2C%20vim%20pelo%20site%20e%20quero%20conversar%20com%20o%20advogado" target="_blank" rel="noopener">Fale com o advogado</a>
+          <a class="botao botao-claro" href="#areas">Ver áreas de atuação</a>
+        </div>
+        <p class="aviso">As informações deste site são gerais e não substituem orientação jurídica. O contato não cria, por si só, relação cliente–advogado.</p>
+      </div>
+      <aside class="cartao" aria-label="Resumo do esboço">
+        <p class="cartao-titulo">O que este esboço mostra</p>
+        <ul>
+          <li>Uma página por área de atuação</li>
+          <li>Descrição dos serviços tratados</li>
+          <li>Como funciona o primeiro contato</li>
+          <li>Link de WhatsApp separado por página</li>
+        </ul>
+        <p class="cartao-pe">Textos ilustrativos, revisados e aprovados pelo advogado antes da publicação.</p>
+      </aside>
+    </section>
+
+    <section id="areas" class="secao wrap">
+      <h2>Áreas de atuação</h2>
+      <ul class="areas">
+        <li>
+          <a href="./servicos/area-1/">Divórcio e família →</a>
+          <p>Descrição curta do tipo de demanda atendida nesta área.</p>
+        </li>
+        <li>
+          <a href="./servicos/area-2/">Inventário →</a>
+          <p>Descrição curta do tipo de demanda atendida nesta área.</p>
+        </li>
+        <li>
+          <a href="./servicos/area-3/">Direito trabalhista →</a>
+          <p>Descrição curta do tipo de demanda atendida nesta área.</p>
+        </li>
+      </ul>
+    </section>
+
+    <section id="atendimento" class="secao wrap">
+      <h2>Como funciona o primeiro contato</h2>
+      <ol class="passos">
+        <li><span>1</span><div><strong>Escolha a área</strong><p>Abra a página do assunto que mais se aproxima do seu caso.</p></div></li>
+        <li><span>2</span><div><strong>Deixe seus dados</strong><p>Preencha o formulário ou chame no WhatsApp com a mensagem da página.</p></div></li>
+        <li><span>3</span><div><strong>Converse com o advogado</strong><p>O próprio advogado responde e esclarece como pode atuar. Detalhes do caso ficam para esse momento.</p></div></li>
+      </ol>
+      <p class="aviso">Não envie documentos, CPF ou informações de saúde por aqui antes do atendimento. Em caso de urgência, ligue ou use o WhatsApp informado no rodapé.</p>
+    </section>
+
+    <section id="contato" class="secao wrap">
+      <h2>Quer conversar com o advogado?</h2>
+      <p>Preencha o formulário. Neste esboço nada é enviado — é apenas uma demonstração do fluxo de contato.</p>
+      <form id="form-lead" class="formulario" novalidate>
+        <label for="nome">Nome *</label>
+        <input id="nome" name="nome" type="text" autocomplete="name" required maxlength="120" placeholder="Seu nome">
+
+        <label for="telefone">WhatsApp com DDD *</label>
+        <input id="telefone" name="telefone" type="tel" autocomplete="tel" required inputmode="numeric" placeholder="(61) 99999-0000">
+
+        <label for="area">Área de interesse</label>
+        <select id="area" name="area">
+          <option value="">Selecione</option>
+          <option>Divórcio e família</option>
+          <option>Inventário</option>
+          <option>Direito trabalhista</option>
+          <option>Outra / não sei ainda</option>
+        </select>
+
+        <label for="descricao">Como podemos ajudar?</label>
+        <textarea id="descricao" name="descricao" rows="3" maxlength="300" placeholder="Resuma sem detalhar dados sensíveis ou documentos"></textarea>
+
+        <label for="como_encontrou">Como nos encontrou?</label>
+        <select id="como_encontrou" name="como_encontrou">
+          <option value="">Selecione</option>
+          <option>Google</option>
+          <option>Instagram</option>
+          <option>WhatsApp</option>
+          <option>Indicação</option>
+          <option>Outro</option>
+        </select>
+
+        <label class="check">
+          <input type="checkbox" id="lgpd" name="lgpd" required>
+          <span>Concordo que meus dados sejam usados apenas para este contato, conforme a <a href="./privacidade.html">Política de Privacidade</a>. Entendo que não devo enviar documentos ou dados sensíveis neste formulário.</span>
+        </label>
+
+        <input type="hidden" name="origem" value="landing-servicos">
+        <input type="hidden" name="pagina" value="inicio">
+        <input type="hidden" name="utm_source" id="utm_source">
+        <input type="hidden" name="utm_medium" id="utm_medium">
+        <input type="hidden" name="utm_campaign" id="utm_campaign">
+
+        <button type="submit">Enviar</button>
+        <p id="feedback" class="feedback" role="status" aria-live="polite"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="rodape">
+    <div class="wrap">
+      <p>João Silva — DF nº 12.345 · Brasília/DF</p>
+      <p>Esboço preparado por Organiza Fácil DF · <a href="./privacidade.html">Privacidade</a></p>
+    </div>
+  </footer>
+  <script src="./form.js"></script>
+</body>
+</html>
